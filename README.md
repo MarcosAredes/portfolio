@@ -1,42 +1,35 @@
-# 🖥️ Marcos Aredes
+# Portfólio MASS — V2 revisada
 
-Bem-vindo ao meu portfólio! Aqui você encontrará projetos que desenvolvi utilizando diferentes tecnologias, demonstrando minhas habilidades em programação e ciência de dados.
+Versão técnica revisada do portfólio de Marcos Aredes.
 
-## 🚀 Sobre Mim
+## Principais correções
 
-👋 Olá! Meu nome é **Marcos Aredes Santos Silva** e sou estudante de **Engenharia de Software** na UNOPAR. Tenho experiência com **Python, JavaScript, C#, Java**, além de conhecimentos em **Machine Learning, Bancos de Dados e Clean Architecture**. Meu foco principal é **ciência de dados e inteligência artificial**.
+- Nova logo em SVG com fundo realmente transparente e tipografia consistente em “MASS”.
+- Logo aplicada no header, menu mobile e footer.
+- Remoção de imagens, vídeos e arquivos duplicados sem uso.
+- Redução do projeto de aproximadamente 60 MB para menos de 150 KB, sem contar o currículo.
+- Ajuste do breakpoint do menu para evitar sobreposição em tablets e notebooks menores.
+- Menu mobile com controle de foco, tecla ESC, overlay, `aria-expanded`, `aria-hidden` e `inert`.
+- Formulário com labels acessíveis e campo anti-spam.
+- Animações progressivas com suporte a `prefers-reduced-motion`.
+- Destaque automático da seção atual no menu.
+- Metadados básicos de SEO, Open Graph e Schema.org.
+- Cards de projetos reescritos como cases reais, sem expor dados confidenciais.
+- Painel visual do hero identificado como demonstração.
 
-📌 Atualmente estou aprimorando minhas habilidades em **C# e Java**, além de trabalhar em projetos de **web scraping, dashboards interativos e automação**.
+## Estrutura
 
-## 🛠️ Tecnologias e Ferramentas
+- `index.html`: conteúdo e estrutura da página.
+- `portfolio.css`: identidade visual e responsividade.
+- `portfolio.js`: menu mobile, animações e navegação ativa.
+- `_img/logo-mass.svg`: logo principal transparente.
+- `_img/logo-mark.svg`: monograma.
+- `_img/curriculo.pdf`: currículo.
 
-- **Linguagens**: Python, JavaScript, C#, Java
-- **Banco de Dados**: SQL, PostgreSQL, Banco de Dados Oracle
-- **Desenvolvimento Web**: HTML, CSS, Flask, Express
-- **Machine Learning**: Pandas, NumPy, Scikit-Learn
-- **Metodologias**: Scrum, Clean Architecture
-- **Outros**: Web Scraping, Automação, APIs
+## Próximas melhorias recomendadas
 
-## 📂 Projetos Destacados
-
-### 📊 Dashboard Interativo
-- Desenvolvimento de um **dashboard dinâmico** usando **Python e Matplotlib**, permitindo o gerenciamento de gastos e investimentos com atualização em tempo real.
-
-### 🤖 Web Scraper para Notebooks Lenovo
-- Criação de um **robô de scraping** em **Python** para coletar informações de notebooks Lenovo, extraindo dados de até **20 páginas**.
-
-### 🏡 Agente Imobiliário Automatizado
-- Desenvolvimento de um **agente imobiliário automatizado** usando **N8n**, IA e APIs para qualificação e recomendação de imóveis.
-
-### 📈 Classificação de Produtos por Faixa de Preço
-- Modelo de **Machine Learning** para categorizar produtos em lojas baseado na faixa de preço.
-
-## 📞 Contato
-
-📧 **E-mail**: marcosaredessantos@gmail.com  
-💼 **LinkedIn**: [linkedin.com/in/marcos-aredes](https://linkedin.com/in/marcos-aredes)  
-👨‍💻 **GitHub**: [github.com/MarcosAredes](https://github.com/MarcosAredes)  
-🌎 **Portfólio**: [m4ss.netlify.app](https://m4ss.netlify.app)  
-
-Sinta-se à vontade para explorar meus projetos e entrar em contato!
-
+1. Substituir as miniaturas abstratas por prints reais e anonimizados dos projetos.
+2. Criar páginas individuais de estudo de caso.
+3. Adicionar links para repositórios ou demonstrações públicas.
+4. Escolher um único e-mail profissional para contato.
+5. Publicar em domínio próprio e configurar analytics e Search Console.

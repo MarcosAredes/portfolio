@@ -1,417 +1,847 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="pt-br">
    <head>
-      <!--codigo do googlefonts -->
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta
+         name="description"
+         content="Portfólio de Marcos Aredes em Ciência de Dados, Banco de Dados, SQL, Business Intelligence, automações com Python e Machine Learning."
+      />
+      <meta name="theme-color" content="#0F1115" />
+      <meta name="author" content="Marcos Aredes" />
+      <meta name="robots" content="index, follow" />
+      <meta property="og:locale" content="pt_BR" />
+      <meta property="og:type" content="website" />
+      <meta property="og:title" content="MASS | Ciência de Dados, SQL, BI e ML" />
+      <meta
+         property="og:description"
+         content="Portfólio de Marcos Aredes com projetos de Ciência de Dados, Banco de Dados, SQL, Power BI, Python, automação e Machine Learning."
+      />
       <link rel="preconnect" href="https://fonts.googleapis.com" />
       <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
       <link
-         href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap"
+         href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@500;700;800&display=swap"
          rel="stylesheet"
       />
-      
-      <!--linkbootstrap-->
+      <link rel="stylesheet" href="./portfolio.css" />
       <script
          src="https://kit.fontawesome.com/1d119343a4.js"
          crossorigin="anonymous"
+         defer
       ></script>
-      <!--Fimlinkbootstrap-->
-      <meta charset="UTF-8" />
-      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-      <link rel="stylesheet" href="./portfolio.css" />
-      <script src="css.js" defer></script>
-      <script src="portfolio.js"></script>
+      <script src="./portfolio.js" defer></script>
       <link rel="shortcut icon" href="_img/favicon.ico" type="image/x-icon" />
-
-      <title>MASS</title>
+      <title>MASS | Ciência de Dados, SQL, BI e ML</title>
+      <script type="application/ld+json">
+         {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Marcos Aredes",
+            "jobTitle": "Analista de Dados e Business Intelligence",
+            "email": "mailto:marcosaredessantos@gmail.com",
+            "telephone": "+55 31 98734-2772",
+            "sameAs": [
+               "https://www.linkedin.com/in/marcos-aredes/",
+               "https://github.com/MarcosAredes"
+            ],
+            "knowsAbout": [
+               "Ciência de Dados",
+               "Power BI",
+               "SQL",
+               "PostgreSQL",
+               "Python",
+               "Machine Learning",
+               "Automação de processos"
+            ]
+         }
+      </script>
    </head>
-
    <body>
-      <!--Cabeçalho-->
-      <header>
-         <div class="interface">
-            <div class="logo">
-               <a name="interface">
-                  <img src="_img/teste2.png" alt="Logo" />
-               </a>
-            </div>
-            <!--logo-->
+      <a class="skip_link" href="#conteudo">Ir para o conteúdo principal</a>
+      <div class="bg-grid" aria-hidden="true"></div>
 
-            <nav class="menu-desktop">
+      <header class="cabecalho">
+         <div class="interface nav_container">
+            <a class="logo" href="#inicio" aria-label="Voltar ao início">
+               <img
+                  src="_img/logo-mass-compact.svg" width="455" height="150"
+                  alt="Logo MASS"
+               />
+            </a>
+
+            <nav class="menu_desktop" aria-label="Menu principal">
                <ul>
-                  <li><a href="#Inicio">Inicio</a></li>
-                  <li><a href="#especialidades">Especialidades</a></li>
-                  <li><a href="#Sobre">Sobre</a></li>
+                  <li><a href="#inicio">Início</a></li>
+                  <li><a href="#servicos">Serviços</a></li>
                   <li><a href="#projetos">Projetos</a></li>
+                  <li><a href="#processo">Processo</a></li>
+                  <li><a href="#sobre">Sobre</a></li>
+                  <li><a href="#contato">Contato</a></li>
                </ul>
             </nav>
 
-            <div class="mass_contato">
-               <a href="#formulario">
-                  <button>Contato</button>
-               </a>
-            </div>
+            <a class="botao_nav" href="#contato"
+               >Solicitar orçamento <i class="fa-solid fa-arrow-right"></i
+            ></a>
 
-            <div class="abrir_menu" id="abrir_menu">
-               <i class="fa-solid fa-list fa-beat fa-lg"></i>
-            </div>
+            <button
+               class="abrir_menu"
+               id="abrir_menu"
+               aria-label="Abrir menu"
+               aria-controls="menu_mobile"
+               aria-expanded="false"
+            >
+               <i class="fa-solid fa-bars"></i>
+            </button>
 
-            <div class="menu_mobile" id="menu_mobile">
-               <div class="fechar_menu">
-                  <i class="fa-sharp fa-regular fa-x fa-lg"></i>
+            <div class="menu_mobile" id="menu_mobile" aria-hidden="true">
+               <div class="menu_mobile_topo">
+                  <img src="_img/logo-mass-compact.svg" width="455" height="150" alt="Logo MASS" />
+                  <button
+                     class="fechar_menu"
+                     id="fechar_menu"
+                     aria-label="Fechar menu"
+                  >
+                     <i class="fa-solid fa-xmark"></i>
+                  </button>
                </div>
-               <!-- fechar_menu -->
-
-               <nav>
+               <nav aria-label="Menu mobile">
                   <ul>
-                     <li><a href="#Inicio">Inicio</a></li>
-                     <li><a href="#especialidades">Especialidades</a></li>
-                     <li><a href="#Sobre">Sobre</a></li>
+                     <li><a href="#inicio">Início</a></li>
+                     <li><a href="#servicos">Serviços</a></li>
                      <li><a href="#projetos">Projetos</a></li>
-                     <li><a href="#formulario">Contato</a></li>
+                     <li><a href="#processo">Processo</a></li>
+                     <li><a href="#sobre">Sobre</a></li>
+                     <li><a href="#contato">Contato</a></li>
                   </ul>
                </nav>
+               <a class="botao_mobile" href="#contato">Solicitar orçamento</a>
             </div>
-            <!--menu_mobile -->
-
             <div class="overlay_menu" id="overlay_menu"></div>
          </div>
-         <!--Fim da interface-->
-
-         <!--fim do cabeçalho-->
       </header>
 
-      <main>
-         <section class="topo_do_site">
-            <!--inicio-->
-            <a name="Inicio"></a>
-            <div class="interface">
-               <div class="flex">
-                  <div class="txt_topo_site">
-                     <h1>TRANSFORMANDO PALAVRAS EM CÓDIGOS <span>.</span></h1>
+      <main id="conteudo">
+         <section class="hero" id="inicio">
+            <div class="interface hero_grid">
+               <div class="hero_texto reveal">
+                  <p class="etiqueta">CIÊNCIA DE DADOS • BI • SQL • ML</p>
+                  <h1>DADOS QUE <span>GERAM DECISÕES.</span></h1>
+                  <p class="hero_descricao">
+                     Ciência de Dados, Banco de Dados, SQL, Business
+                     Intelligence, Python e Machine Learning para transformar
+                     informação em estratégia, performance e resultados reais.
+                  </p>
 
-                     <p>
-                        Criatividade e inovação andam lado a lado. Com
-                        funcionalidade intuitiva e otimização para resultados.
-                     </p>
+                  <div class="hero_acoes">
+                     <a class="botao_principal" href="#contato"
+                        >Solicitar orçamento
+                        <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                     <a class="botao_secundario" href="#projetos"
+                        >Ver projetos
+                        <i class="fa-solid fa-table-cells-large"></i
+                     ></a>
+                  </div>
 
-                     <div class="mass_contato">
-                        <a href="#formulario">
-                           <button>Entre em contato</button>
-                        </a>
+                  <div class="hero_stats" aria-label="Destaques do portfólio">
+                     <div class="stat_box">
+                        <strong>90 mil+ registros validados</strong>
+                        <span>Base comercial tratada com regras de qualidade</span>
+                     </div>
+                     <div class="stat_box">
+                        <strong>11 regiões de MG analisadas</strong>
+                        <span>Scores econômicos e comerciais estruturados</span>
+                     </div>
+                     <div class="stat_box">
+                        <strong>Pipeline automatizado</strong>
+                        <span>ERP → Python → PostgreSQL → Power BI</span>
+                     </div>
+                     <div class="stat_box">
+                        <strong>Soluções documentadas</strong>
+                        <span>Indicadores, scores, modelos e orientação de uso</span>
                      </div>
                   </div>
-                  <!--txt_topo_site-->
                </div>
-               <!--flex-->
-            </div>
-            <!--fimInterface-->
-         </section>
-         <!--fim-->
 
-         <section class="especialidades">
-            <!--inicio-->
-            <a name="especialidades"></a>
-            <div class="interface">
-               <h2 class="titulo">MINHAS <span>ESPECIALIDADES</span></h2>
-               <div class="flex">
-                  <!--especialidades_box-->
-
-                  <div class="especialidades_box">
-                     <div style=" justify-content: space-between;">
-                        <i class="fa-solid fa-c fa-beat fa-xl"></i>
-                        <i class="fa-solid fa-hashtag fa-beat fa-sm"></i>
+               <div class="hero_painel reveal">
+                  <span class="demo_badge">Demonstração visual</span>
+                  <div class="painel_topo">
+                     <div class="painel_brand">
+                        <img src="_img/logo-mark.svg" alt="Monograma MASS" />
+                        <div>
+                           <strong>MASS</strong>
+                           <span>Dados • SQL • BI • ML</span>
+                        </div>
                      </div>
-                     <h3 class="titulo">C#</h3>
-                     <p>
-                        é uma linguagem de programação, multiparadigma, de
-                        tipagem forte, desenvolvida pela Microsoft como parte da
-                        plataforma .NET. A sua sintaxe orientada a objetos foi
-                        baseada no C++ mas inclui muitas influências de outras
-                        linguagens de programação, como Object Pascal e,
-                        principalmente do Java
-                     </p>
+                     <ul class="painel_menu">
+                        <li class="ativo">Sobre</li>
+                        <li>Serviços</li>
+                        <li>Projetos</li>
+                        <li>Contato</li>
+                     </ul>
                   </div>
 
-                  <!--especialidades_box-->
-
-                  <div class="especialidades_box">
-                     <i class="fa-brands fa-java fa-fade fa-2xl"></i>
-                     <h3 class="titulo">Java</h3>
-                     <p>
-                        Java é uma linguagem de programação orientada a objetos amplamente utilizada para desenvolvimento de aplicações empresariais, sistemas distribuídos e aplicativos Android. Sua portabilidade, segurança e robustez fazem dele uma escolha popular para soluções escaláveis e de alto desempenho.
-                     </p>
-                  </div>
-
-                  <!--especialidades_box-->
-
-                  <div class="especialidades_box">
-                     <i class="fa-brands fa-python fa-fade fa-xl"></i>
-                     <h3 class="titulo">Python</h3>
-                     <p>
-                        Python é uma linguagem de programação amplamente usada
-                        em aplicações da Web, desenvolvimento de software,
-                        ciência de dados e machine learning (ML). Os
-                        desenvolvedores usam o Python porque é eficiente e fácil
-                        de aprender e pode ser executada em muitas plataformas
-                        diferentes. Os usos mais comuns da linguagem Python
-                        incluem desenvolvimento web, automação, testagem de
-                        software, análise de dados, machine learning e
-                        desenvolvimento de jogos.
-                     </p>
-                  </div>
-                  <!--especialidades_box-->
-               </div>
-               <!--flex-->
-            </div>
-            <!--interface-->
-         </section>
-         <!--fim-->
-
-         <section class="sobre">
-            <div class="interface">
-               <a name="Sobre"></a>
-               <div class="flex">
-                  <div class="txt_sobre">
-                     <h2 class="sobre">
-                        MUITO PRAZER, <span>SOU MARCOS AREDES.</span>
-                     </h2>
-                     <p>
-                        MUITO PRAZER, SOU MARCOS AREDES.
-
-                        Meu nome é Marcos Aredes Santos Silva, sou estudante do terceiro
-                        semestre de Engenharia de Software na Unopar, em Belo Horizonte, 
-                        com previsão de conclusão em fevereiro de 2027. Paralelamente, 
-                        curso Bacharelado em Ciências Econômicas pela GranFaculdade, 
-                        com duração de 8 semestres e previsão de conclusão em 2028. 
-                        Essa formação dupla reflete meu interesse em unir tecnologia e 
-                        conhecimento analítico para criar soluções inteligentes e sustentáveis.                        
-                                       <br />
-                                       <br />
-
-                        Ao longo da graduação em Engenharia de Software, venho desenvolvendo 
-                        uma base sólida em lógica de programação e habilidades práticas com 
-                        linguagens como Python, JavaScript e C#. Tenho conhecimentos em bancos 
-                        de dados e experiência com metodologias ágeis, como o Scrum, que me 
-                        permitem atuar de forma organizada, colaborativa e produtiva em equipe.                        
-                                       <br />
-                                       <br />
-
-                        Atualmente, estou em busca de uma oportunidade desafiadora, onde possa 
-                        aplicar e expandir meus conhecimentos. Tenho me aprofundado em C#, 
-                        reconhecendo seu valor na construção de softwares robustos e eficientes. 
-                        Já realizei projetos práticos com Flask, manipulação de JSON e integração
-                        de APIs, além de estudar Clean Architecture e práticas de otimização de 
-                        código, sempre com foco na qualidade técnica e escalabilidade das soluções.                    
-                                    <br />
-                                    <br />
-
-                        Minhas habilidades vão além da programação. Sou comunicativo, criativo e 
-                        colaborativo, qualidades que considero fundamentais para trabalhar em 
-                        equipe e impulsionar a inovação. Tenho grande interesse por Machine Learning, 
-                        área estratégica e essencial para o futuro da tecnologia, na qual desejo me 
-                        especializar cada vez mais.
-
-                                    <br/>
-                                    <br/>
-                        
-                        Com a combinação das áreas de tecnologia e economia, busco uma formação completa que me 
-                        permita analisar dados com profundidade, entender o contexto dos negócios e entregar 
-                        soluções que façam a diferença.
-
-                                    <br>
-                                    <br>
+                  <div class="painel_grid">
+                     <div class="painel_intro">
+                        <p class="etiqueta mini">ANÁLISE DE DADOS & BI</p>
+                        <h2>DADOS QUE <span>GERAM DECISÕES.</span></h2>
+                        <p>
+                           Dashboards, SQL, Power BI, Python e Machine Learning
+                           para apoiar decisões com clareza e velocidade.
                         </p>
-                     <div class="mass_social">
-                        <a
-                           href="https://www.linkedin.com/in/marcos-aredes/"
-                           target="_blank"
-                           ><button>
-                              <i
-                                 class="fa-brands fa-linkedin-in fa-beat fa-xl"
-                              ></i></button
-                        ></a>
-
-                        <a
-                           href="https://github.com/MarcosAredes"
-                           target="_blank"
-                           ><button>
-                              <i
-                                 class="fa-brands fa-github fa-beat fa-xl"
-                              ></i></button
-                        ></a>
-
-                        <a href="_img/currículo.pdf" target="_blank">
-                           <button>
-                              <i 
-                              
-                              class="fa-solid fa-paperclip fa-beat fa-xl"
-                              
-                              ></i></button>
-                           </a>
+                        <div class="chips">
+                           <span>SQL</span>
+                           <span>Power BI</span>
+                           <span>Python</span>
+                           <span>Machine Learning</span>
+                           <span>Automação</span>
+                        </div>
                      </div>
-                     <!--mass_social-->
+
+                     <div class="painel_kpis">
+                        <div class="kpi">
+                           <small>Receita</small><strong>R$ 1,25M</strong
+                           ><span>+18,2%</span>
+                        </div>
+                        <div class="kpi">
+                           <small>Usuários</small><strong>24,8K</strong
+                           ><span>+12,7%</span>
+                        </div>
+                        <div class="kpi">
+                           <small>Conversão</small><strong>3,45%</strong
+                           ><span>+8,6%</span>
+                        </div>
+                        <div class="kpi">
+                           <small>Ticket médio</small><strong>R$ 215,40</strong
+                           ><span>+9,3%</span>
+                        </div>
+                     </div>
+
+                     <div class="chart_card line_chart">
+                        <div class="card_title">Evolução de receita</div>
+                        <div class="chart_lines">
+                           <span style="height: 30%"></span>
+                           <span style="height: 52%"></span>
+                           <span style="height: 47%"></span>
+                           <span style="height: 66%"></span>
+                           <span style="height: 51%"></span>
+                           <span style="height: 61%"></span>
+                           <span style="height: 79%"></span>
+                           <span style="height: 70%"></span>
+                           <span style="height: 84%"></span>
+                        </div>
+                        <div class="chart_labels">
+                           <span>JAN</span><span>FEV</span><span>MAR</span
+                           ><span>ABR</span><span>MAI</span><span>JUN</span>
+                        </div>
+                     </div>
+
+                     <div class="chart_duo">
+                        <div class="chart_card donut_card">
+                           <div class="card_title">Canais</div>
+                           <div class="donut_wrap">
+                              <div class="donut"></div>
+                              <ul>
+                                 <li><span class="dot web"></span>Web 48%</li>
+                                 <li><span class="dot app"></span>App 32%</li>
+                                 <li>
+                                    <span class="dot mail"></span>Email 12%
+                                 </li>
+                                 <li>
+                                    <span class="dot outros"></span>Outros 8%
+                                 </li>
+                              </ul>
+                           </div>
+                        </div>
+                        <div class="chart_card bars_card">
+                           <div class="card_title">Top produtos</div>
+                           <div class="bar_group">
+                              <span>Produto A</span>
+                              <div><i style="width: 84%"></i></div>
+                           </div>
+                           <div class="bar_group">
+                              <span>Produto B</span>
+                              <div><i style="width: 66%"></i></div>
+                           </div>
+                           <div class="bar_group">
+                              <span>Produto C</span>
+                              <div><i style="width: 49%"></i></div>
+                           </div>
+                           <div class="bar_group">
+                              <span>Produto D</span>
+                              <div><i style="width: 36%"></i></div>
+                           </div>
+                           <div class="bar_group">
+                              <span>Outros</span>
+                              <div><i style="width: 28%"></i></div>
+                           </div>
+                        </div>
+                     </div>
                   </div>
-                  <!--txt_sobre-->
                </div>
-               <!--Flex-->
             </div>
-            <!--interface-->
          </section>
-         <!--sobre-->
 
-         <section class="portfolio">
-            <div class="interface">
-               <a name="projetos"></a>
-               <h2 class="titulo">MEU <span>PORTFÓLIO.</span></h2>
-               <div class="flex">
-                  <div
-                     class="img_portfolio"
-                     style="background-image: url(Vago)"
-                  >
-                     <div class="overlay">C#</div>
-                  </div>
-                  <!--img_portfolio-->
-
-                  <div class="img_portfolio">
-                     <video
-                        autoplay
-                        loop
-                        muted
-                        playsinline
-                        poster="_img/Mario.mp4"
-                        style="width: 110%; height: 400px"
-                     >
-                        <!-- Adicione os formatos de vídeo suportados, como MP4, WebM, etc. -->
-                        <source src="./_img/Mario.mp4" type="video/mp4" />
-                        <!-- Adicione mais formatos conforme necessário -->
-                     </video>
-                     <div class="overlay">Projeto JavaScript</div>
-                  </div>
-                  <!--img_portfolio-->
-                  <div class="img_portfolio">
-                     <video
-                        autoplay
-                        loop
-                        muted
-                        playsinline
-                        poster="_img/flappyIA.mp4"
-                        style="width: 95%; height: 95%"
-                     >
-                        <source src="./_img/flappyIA.mp4" type="video/mp4" />
-                     </video>
-                     <div class="overlay">Projeto Python</div>
-                  </div>
-
-                  <!--img_portfolio-->
+         <section class="stack strip">
+            <div class="interface stack_grid reveal">
+               <div>
+                  <i class="fa-solid fa-chart-simple"></i><span>Power BI</span>
                </div>
-               <!--flex-->
+               <div><i class="fa-solid fa-database"></i><span>SQL</span></div>
+               <div>
+                  <i class="fa-solid fa-server"></i><span>PostgreSQL</span>
+               </div>
+               <div><i class="fa-brands fa-python"></i><span>Python</span></div>
+               <div>
+                  <i class="fa-solid fa-file-excel"></i><span>Excel</span>
+               </div>
+               <div>
+                  <i class="fa-solid fa-brain"></i><span>Machine Learning</span>
+               </div>
             </div>
-            <!--interface-->
          </section>
-         <!--section-->
 
-         <section class="formulario">
-            <a name="formulario"></a>
-            <div class="interface">
-               <h2 class="titulo">FALAR <span>COMIGO.</span></h2>
+         <section class="servicos" id="servicos">
+            <div class="interface section_grid">
+               <div class="section_intro reveal">
+                  <p class="etiqueta">Serviços</p>
+                  <h2>Como posso te ajudar</h2>
+                  <p>
+                     Soluções pensadas para transformar dados dispersos em
+                     relatórios úteis, processos mais rápidos e decisões
+                     melhores.
+                  </p>
+               </div>
+
+               <div class="cards_grid reveal">
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-chart-column"></i><span>01</span>
+                     </div>
+                     <h3>Dashboards em Power BI</h3>
+                     <p>
+                        Criação de dashboards interativos com foco em
+                        indicadores, metas, vendas, estoque, performance e
+                        tomada de decisão.
+                     </p>
+                     <a href="#contato"
+                        >Saiba mais <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-database"></i><span>02</span>
+                     </div>
+                     <h3>SQL & PostgreSQL</h3>
+                     <p>
+                        Consultas, modelagem de dados, estruturação de tabelas,
+                        integrações e preparação de bases para BI e relatórios.
+                     </p>
+                     <a href="#contato"
+                        >Saiba mais <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-brands fa-python"></i><span>03</span>
+                     </div>
+                     <h3>Automações com Python</h3>
+                     <p>
+                        Automação de rotinas, tratamento de bases, consolidação
+                        de arquivos e geração de relatórios de forma escalável.
+                     </p>
+                     <a href="#contato"
+                        >Saiba mais <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-file-excel"></i><span>04</span>
+                     </div>
+                     <h3>Excel & Relatórios</h3>
+                     <p>
+                        Planilhas organizadas, análises gerenciais, fórmulas,
+                        Tabelas Dinâmicas e controles práticos para o dia a dia.
+                     </p>
+                     <a href="#contato"
+                        >Saiba mais <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-brain"></i><span>05</span>
+                     </div>
+                     <h3>Ciência de Dados & ML</h3>
+                     <p>
+                        Modelos preditivos, classificação, regressão, clustering
+                        e validação de scores para gerar previsões e insights.
+                     </p>
+                     <a href="#contato"
+                        >Saiba mais <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-globe"></i><span>06</span>
+                     </div>
+                     <h3>APIs & Web Scraping</h3>
+                     <p>
+                        Integração com APIs e coleta de dados da web para
+                        alimentar bases analíticas, monitoramentos e automações.
+                     </p>
+                     <a href="#contato"
+                        >Saiba mais <i class="fa-solid fa-arrow-right"></i
+                     ></a>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <section class="projetos" id="projetos">
+            <div class="interface section_grid projects_layout">
+               <div class="section_intro reveal">
+                  <p class="etiqueta">Projetos em destaque</p>
+                  <h2>Projetos construídos para problemas reais</h2>
+                  <p>
+                     Cases desenvolvidos com dados reais, integração de fontes,
+                     automação, análise e visualização — sem expor informações
+                     confidenciais.
+                  </p>
+                  <a class="botao_secundario inline" href="#contato"
+                     >Falar sobre um projeto
+                     <i class="fa-solid fa-arrow-right"></i
+                  ></a>
+               </div>
+
+               <div class="projetos_grid reveal">
+                  <article class="card_projeto">
+                     <div class="thumb thumb_dashboard">
+                        <div class="thumb_top">
+                           <span></span><span></span><span></span>
+                        </div>
+                        <div class="thumb_chart"></div>
+                        <div class="thumb_bottom">
+                           <div class="circle_chart"></div>
+                           <div class="mini_bars">
+                              <i></i><i></i><i></i><i></i>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="project_meta"><span>Case real</span><span>BI &amp; Engenharia de Dados</span></div>
+                     <h3>Pipeline Comercial e Dashboard de Vendas</h3>
+                     <p>
+                        Automação de extração, tratamento e carga de dados do
+                        ERP para PostgreSQL, com camada analítica no Power BI,
+                        regras comerciais e validação de mais de 90 mil registros.
+                     </p>
+                     <ul>
+                        <li>Power BI</li>
+                        <li>PostgreSQL</li>
+                        <li>Python</li>
+                        <li>DAX</li>
+                     </ul>
+                     <button class="case_link" type="button" data-modal="case-vendas">
+                        Ver estudo de caso <i class="fa-solid fa-arrow-right"></i>
+                     </button>
+                  </article>
+
+                  <article class="card_projeto">
+                     <div class="thumb thumb_automation">
+                        <div class="code_window">
+                           <span></span><span></span><span></span><span></span
+                           ><span></span><span></span>
+                        </div>
+                        <div class="flow_nodes"><i></i><i></i><i></i></div>
+                     </div>
+                     <div class="project_meta"><span>Case real</span><span>APIs &amp; Analytics</span></div>
+                     <h3>Radar Econômico e Score Regional</h3>
+                     <p>
+                        Aplicação que integra séries do Banco Central e dados
+                        do IBGE, organiza o histórico em PostgreSQL e gera scores
+                        e recomendações para 11 regiões comerciais de Minas Gerais.
+                     </p>
+                     <ul>
+                        <li>Python</li>
+                        <li>PostgreSQL</li>
+                        <li>APIs</li>
+                        <li>ETL</li>
+                     </ul>
+                     <button class="case_link" type="button" data-modal="case-radar">
+                        Ver estudo de caso <i class="fa-solid fa-arrow-right"></i>
+                     </button>
+                  </article>
+
+                  <article class="card_projeto">
+                     <div class="thumb thumb_ml">
+                        <div class="scatter">
+                           <b class="y"></b><b class="b"></b><b class="y"></b
+                           ><b class="b"></b><b class="y"></b><b class="b"></b
+                           ><b class="y"></b><b class="b"></b><b class="y"></b
+                           ><b class="b"></b> <b class="y"></b><b class="b"></b
+                           ><b class="y"></b><b class="b"></b><b class="y"></b
+                           ><b class="b"></b>
+                        </div>
+                     </div>
+                     <div class="project_meta"><span>Em evolução</span><span>Econometria &amp; ML</span></div>
+                     <h3>IDC e Modelagem de Demanda</h3>
+                     <p>
+                        Estrutura de índice e modelagem para combinar renda,
+                        população, consumo, canais e variáveis econômicas na
+                        análise de demanda regional e construção de cenários.
+                     </p>
+                     <ul>
+                        <li>Python</li>
+                        <li>Estatística</li>
+                        <li>Econometria</li>
+                        <li>Machine Learning</li>
+                     </ul>
+                     <button class="case_link" type="button" data-modal="case-idc">
+                        Ver estudo de caso <i class="fa-solid fa-arrow-right"></i>
+                     </button>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <section class="resultados" id="resultados">
+            <div class="interface resultados_wrap reveal">
+               <div class="resultados_intro">
+                  <p class="etiqueta">Resultados e capacidade técnica</p>
+                  <h2>Da base bruta à decisão</h2>
+                  <p>Projetos que combinam engenharia, análise e visão de negócio, com foco em confiabilidade e uso prático.</p>
+               </div>
+               <div class="resultados_grid">
+                  <article><strong>90 mil+</strong><span>registros tratados e conciliados</span></article>
+                  <article><strong>11</strong><span>regiões comerciais analisadas em Minas Gerais</span></article>
+                  <article><strong>4</strong><span>séries econômicas integradas do Banco Central</span></article>
+                  <article><strong>1 fluxo</strong><span>ERP → Python → PostgreSQL → Power BI</span></article>
+               </div>
+            </div>
+         </section>
+
+         <section class="processo" id="processo">
+            <div class="interface section_grid process_layout">
+               <div class="section_intro reveal">
+                  <p class="etiqueta">Meu processo</p>
+                  <h2>Metodologia orientada a resultados</h2>
+                  <p>
+                     Do entendimento do problema até a entrega final, o foco é
+                     construir soluções claras, úteis e fáceis de usar.
+                  </p>
+               </div>
+               <div class="passos_grid reveal">
+                  <article class="passo">
+                     <span><i class="fa-regular fa-comments"></i></span>
+                     <h3>1. Entendimento</h3>
+                     <p>
+                        Entendo seu contexto, a dor do processo, a origem dos
+                        dados e o resultado esperado.
+                     </p>
+                  </article>
+                  <article class="passo">
+                     <span><i class="fa-solid fa-database"></i></span>
+                     <h3>2. Tratamento de Dados</h3>
+                     <p>
+                        Faço coleta, limpeza, organização, padronização e
+                        validação para garantir confiabilidade.
+                     </p>
+                  </article>
+                  <article class="passo">
+                     <span><i class="fa-solid fa-chart-line"></i></span>
+                     <h3>3. Análise / Modelagem</h3>
+                     <p>
+                        Construo análises, consultas, dashboards, automações ou
+                        modelos quantitativos conforme o objetivo.
+                     </p>
+                  </article>
+                  <article class="passo">
+                     <span><i class="fa-solid fa-rocket"></i></span>
+                     <h3>4. Entrega</h3>
+                     <p>
+                        Entrego a solução final com suporte, documentação básica
+                        e orientação de uso.
+                     </p>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <section class="sobre" id="sobre">
+            <div class="interface sobre_grid">
+               <div class="sobre_card reveal">
+                  <div class="perfil_badge perfil_pronto" aria-label="Espaço preparado para foto profissional">
+                     <div class="perfil_iniciais">MA</div>
+                     <span>Marcos Aredes</span>
+                  </div>
+                  <div class="sobre_texto">
+                     <p class="etiqueta">Sobre mim</p>
+                     <h2>Olá, eu sou <span>Marcos Aredes.</span></h2>
+                     <p>
+                        Atuo com análise de dados, Business Intelligence, automação
+                        de processos e desenvolvimento de soluções orientadas por
+                        dados. Utilizo Power BI, Excel, SQL, PostgreSQL e Python para
+                        transformar bases desorganizadas em informações claras e
+                        úteis para a tomada de decisão.
+                     </p>
+                     <p>
+                        Também curso Engenharia de Software e Ciências Econômicas,
+                        combinando tecnologia, dados e visão de negócio na construção
+                        de soluções práticas e confiáveis.
+                     </p>
+                     <div class="info_tags">
+                        <span
+                           ><i class="fa-solid fa-briefcase"></i> Analista de
+                           Dados & BI</span
+                        >
+                        <span
+                           ><i class="fa-solid fa-laptop-code"></i>
+                           Freelancer</span
+                        >
+                        <span
+                           ><i class="fa-solid fa-bullseye"></i> Foco em
+                           resultados</span
+                        >
+                     </div>
+                  </div>
+               </div>
+
+               <div class="sobre_lateral reveal">
+                  <div class="bio_box">
+                     <h3>Especialidades</h3>
+                     <div class="tags">
+                        <span>Power BI</span><span>SQL</span
+                        ><span>PostgreSQL</span><span>Python</span
+                        ><span>Excel</span><span>Pandas</span
+                        ><span>Automação</span><span>Machine Learning</span
+                        ><span>ETL</span><span>APIs</span
+                        ><span>Web Scraping</span><span>Dashboards</span>
+                     </div>
+                  </div>
+                  <div class="bio_box info_list">
+                     <div>
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                           <strong>Formação</strong
+                           ><span
+                              >Engenharia de Software & Ciências
+                              Econômicas</span
+                           >
+                        </div>
+                     </div>
+                     <div>
+                        <i class="fa-solid fa-diagram-project"></i>
+                        <div>
+                           <strong>Experiência</strong
+                           ><span
+                              >Inteligência Comercial, análise de vendas, dashboards,
+                              integração ERP/CRM e automação de bases</span
+                           >
+                        </div>
+                     </div>
+                     <div>
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <div>
+                           <strong>Missão</strong
+                           ><span
+                              >Ajudar empresas a tomarem decisões melhores com
+                              dados confiáveis.</span
+                           >
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <section class="cta_contato" id="contato">
+            <div class="interface contato_wrap reveal">
+               <div class="cta_texto">
+                  <p class="etiqueta">Contato</p>
+                  <h2>
+                     Vamos transformar seus dados em
+                     <span>vantagem competitiva?</span>
+                  </h2>
+                  <p>
+                     Precisa organizar dados, automatizar uma rotina ou transformar
+                     indicadores em decisões? Conte o contexto e eu retorno com uma
+                     proposta de caminho para o projeto.
+                  </p>
+                  <div class="cta_links">
+                     <a class="mini_cta" href="mailto:marcosaredessantos@gmail.com?subject=Contato pelo portfólio MASS"
+                        ><i class="fa-regular fa-envelope"></i>
+                        marcosaredessantos@gmail.com</a
+                     >
+                     <a class="mini_cta destaque_whatsapp" href="https://wa.me/5531987342772?text=Olá%20Marcos!%20Vi%20seu%20portfólio%20e%20gostaria%20de%20conversar%20sobre%20um%20projeto." target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i> Falar pelo WhatsApp
+                     </a>
+                     <a
+                        class="mini_cta"
+                        href="_img/curriculo.pdf"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        ><i class="fa-regular fa-file-lines"></i> Ver
+                        currículo</a
+                     >
+                  </div>
+               </div>
 
                <form
                   method="post"
-                  id="form"
                   action="https://formsubmit.co/marcosaredessantos@gmail.com"
+                  aria-label="Formulário de contato"
                >
+                  <input type="hidden" name="_captcha" value="false" />
+                  <input type="hidden" name="_template" value="table" />
                   <input
+                     class="campo_armadilha"
+                     type="text"
+                     name="_honey"
+                     tabindex="-1"
+                     autocomplete="off"
+                     aria-hidden="true"
+                  />
+                  <input
+                     type="hidden"
+                     name="_subject"
+                     value="Novo contato pelo portfólio MASS"
+                  />
+                  <label class="sr_only" for="nome">Seu nome</label>
+                  <input
+                     id="nome"
                      type="text"
                      name="nome"
-                     id="nome"
-                     placeholder="Nome:"
+                     placeholder="Seu nome"
+                     autocomplete="name"
                      required
                   />
-
+                  <label class="sr_only" for="email">Seu e-mail</label>
                   <input
-                     type="text"
-                     name="email"
                      id="email"
-                     placeholder="E-mail:"
+                     type="email"
+                     name="email"
+                     placeholder="Seu e-mail"
+                     autocomplete="email"
                      required
                   />
-
+                  <label class="sr_only" for="assunto">Assunto do projeto</label>
                   <input
+                     id="assunto"
                      type="text"
-                     name="numero"
-                     id="numero"
-                     placeholder="Celular:"
+                     name="assunto"
+                     placeholder="Assunto do projeto"
+                     autocomplete="off"
                   />
-
+                  <label class="sr_only" for="mensagem">Mensagem</label>
                   <textarea
-                     name="mensagem"
                      id="mensagem"
-                     cols=""
-                     rows=""
-                     placeholder="Sua mensagem:"
+                     name="mensagem"
+                     placeholder="Conte rapidamente o que você precisa"
                      required
                   ></textarea>
-
-                  <div class="mass_enviar">
-                     <input type="submit" value="ENVIAR!" id="button" />
-                  </div>
+                  <button type="submit" class="botao_principal full">
+                     Enviar mensagem <i class="fa-solid fa-paper-plane"></i>
+                  </button>
                </form>
             </div>
-            <!--interface-->
          </section>
-         <!--section-->
+
+         <dialog class="case_modal" id="case-vendas" aria-labelledby="titulo-case-vendas">
+            <div class="modal_shell">
+               <button class="modal_close" type="button" aria-label="Fechar estudo de caso"><i class="fa-solid fa-xmark"></i></button>
+               <p class="etiqueta">Estudo de caso • BI & Engenharia de Dados</p>
+               <h2 id="titulo-case-vendas">Pipeline Comercial e Dashboard de Vendas</h2>
+               <p class="modal_lead">Automação de dados comerciais do ERP até a camada de decisão no Power BI.</p>
+               <div class="case_flow" aria-label="Arquitetura do projeto">
+                  <span>ERP</span><i class="fa-solid fa-arrow-right"></i><span>Python</span><i class="fa-solid fa-arrow-right"></i><span>PostgreSQL</span><i class="fa-solid fa-arrow-right"></i><span>Power BI</span>
+               </div>
+               <div class="case_details">
+                  <article><h3>Problema</h3><p>Base comercial extensa, regras de negócio distribuídas e divergências entre atualização manual e fluxo automatizado.</p></article>
+                  <article><h3>Solução</h3><p>Pipeline de extração, tratamento, validação e carga em PostgreSQL, com camada analítica e indicadores no Power BI.</p></article>
+                  <article><h3>Resultado</h3><p>Mais de 90 mil registros conciliados, rotina reproduzível, regras documentadas e redução do esforço operacional.</p></article>
+               </div>
+               <p class="confidencial"><i class="fa-solid fa-shield-halved"></i> Informações sensíveis foram anonimizadas.</p>
+               <a class="botao_principal" href="https://wa.me/5531987342772?text=Olá%20Marcos!%20Quero%20conversar%20sobre%20um%20projeto%20de%20BI%20e%20automação." target="_blank" rel="noopener noreferrer">Quero um projeto semelhante <i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+         </dialog>
+
+         <dialog class="case_modal" id="case-radar" aria-labelledby="titulo-case-radar">
+            <div class="modal_shell">
+               <button class="modal_close" type="button" aria-label="Fechar estudo de caso"><i class="fa-solid fa-xmark"></i></button>
+               <p class="etiqueta">Estudo de caso • APIs & Analytics</p>
+               <h2 id="titulo-case-radar">Radar Econômico e Score Regional</h2>
+               <p class="modal_lead">Integração de fontes públicas para transformar variáveis econômicas em visão regional.</p>
+               <div class="case_flow" aria-label="Arquitetura do projeto">
+                  <span>BCB / IBGE</span><i class="fa-solid fa-arrow-right"></i><span>APIs</span><i class="fa-solid fa-arrow-right"></i><span>PostgreSQL</span><i class="fa-solid fa-arrow-right"></i><span>Scores</span>
+               </div>
+               <div class="case_details">
+                  <article><h3>Problema</h3><p>Dados econômicos dispersos e dificuldade para comparar oportunidades entre regiões comerciais.</p></article>
+                  <article><h3>Solução</h3><p>Coleta via APIs, histórico estruturado em banco e modelo de score para 11 regiões de Minas Gerais.</p></article>
+                  <article><h3>Resultado</h3><p>Visão padronizada de risco e oportunidade, com recomendações e base preparada para evolução analítica.</p></article>
+               </div>
+               <p class="confidencial"><i class="fa-solid fa-chart-line"></i> Projeto em evolução contínua conforme novas fontes são incorporadas.</p>
+               <a class="botao_principal" href="https://wa.me/5531987342772?text=Olá%20Marcos!%20Quero%20conversar%20sobre%20um%20projeto%20de%20dados%20econômicos." target="_blank" rel="noopener noreferrer">Quero um projeto semelhante <i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+         </dialog>
+
+         <dialog class="case_modal" id="case-idc" aria-labelledby="titulo-case-idc">
+            <div class="modal_shell">
+               <button class="modal_close" type="button" aria-label="Fechar estudo de caso"><i class="fa-solid fa-xmark"></i></button>
+               <p class="etiqueta">Estudo de caso • Econometria & ML</p>
+               <h2 id="titulo-case-idc">IDC e Modelagem de Demanda</h2>
+               <p class="modal_lead">Estrutura quantitativa para combinar variáveis econômicas, demográficas e comerciais.</p>
+               <div class="case_flow" aria-label="Arquitetura do projeto">
+                  <span>Demografia</span><span>Renda</span><span>Consumo</span><span>Canais</span><i class="fa-solid fa-arrow-right"></i><span>IDC</span>
+               </div>
+               <div class="case_details">
+                  <article><h3>Problema</h3><p>Ausência de uma medida única para comparar potencial de demanda entre regiões e construir cenários.</p></article>
+                  <article><h3>Solução</h3><p>Definição de variáveis, pesos, validações e estrutura de modelagem estatística e econométrica.</p></article>
+                  <article><h3>Próxima etapa</h3><p>Calibração com dados reais de vendas, testes preditivos e avaliação de estabilidade fora da amostra.</p></article>
+               </div>
+               <p class="confidencial"><i class="fa-solid fa-flask"></i> Projeto marcado como “em evolução” para manter transparência sobre o estágio atual.</p>
+               <a class="botao_principal" href="https://wa.me/5531987342772?text=Olá%20Marcos!%20Quero%20conversar%20sobre%20um%20projeto%20de%20modelagem%20de%20demanda." target="_blank" rel="noopener noreferrer">Quero discutir uma modelagem <i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+         </dialog>
       </main>
 
       <footer>
-         <div class="interface">
-            <div class="line_footer">
-               <div class="flex">
-                  <div class="logo_footer">
-                     <img src="_img/teste2.png" alt="Logo" />
-                  </div>
-                  <div class="mass_social">
-                     <a
-                        href="https://www.linkedin.com/in/marcos-aredes/"
-                        target="_blank"
-                        ><button>
-                           <i
-                              class="fa-brands fa-linkedin-in fa-beat fa-xl"
-                           ></i></button
-                     ></a>
-
-                     <a href="https://github.com/MarcosAredes" target="_blank"
-                        ><button>
-                           <i
-                              class="fa-brands fa-github fa-beat fa-xl"
-                           ></i></button
-                     ></a>
-
-                     <a href="_img/currículo.pdf" target="_blank">
-                           <button>
-                              <i 
-                              
-                              class="fa-solid fa-paperclip fa-beat fa-xl"
-                              
-                              ></i></button>
-                           </a>
-                  </div>
-                  <!--mass_social-->
-               </div>
-               <!--flex-->
-            </div>
-            <!--line_footer-->
-
-            <div class="line_footer borda">
+         <div class="interface footer_grid">
+            <div class="footer_brand">
+               <img src="_img/logo-mass.svg" width="760" height="180" alt="Logo MASS" />
                <p>
-                  <i class="fa-sharp fa-solid fa-envelope fa-beat fa-xl"></i>
-                  <a href="mailto:marcosaredessantos@gmail.com"
-                     >marcosaredessantos@gmail.com</a
-                  >
+                  Análise de dados, SQL, BI, automações e Machine Learning para
+                  transformar informação em resultado.
                </p>
             </div>
-            <!--line_footer-->
+            <div class="footer_links">
+               <a href="#servicos">Serviços</a>
+               <a href="#projetos">Projetos</a>
+               <a href="#sobre">Sobre</a>
+               <a href="#contato">Contato</a>
+            </div>
+            <div class="social">
+               <a
+                  href="https://www.linkedin.com/in/marcos-aredes/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  ><i class="fa-brands fa-linkedin-in"></i
+               ></a>
+               <a
+                  href="https://github.com/MarcosAredes"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="GitHub"
+                  ><i class="fa-brands fa-github"></i
+               ></a>
+               <a href="mailto:marcosaredessantos@gmail.com?subject=Contato pelo portfólio MASS" aria-label="E-mail"
+                  ><i class="fa-regular fa-envelope"></i
+               ></a>
+            </div>
          </div>
-         <!--interface-->
+         <div class="interface footer_bottom">
+            © <span id="ano_atual">2026</span> Marcos Aredes. Todos os direitos reservados.
+         </div>
       </footer>
    </body>
 </html>

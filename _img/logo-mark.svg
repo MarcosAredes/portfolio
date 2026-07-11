@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Monograma MASS</title>
+  <desc id="desc">Letra M com barras de dados dentro de um hexágono</desc>
+  <defs>
+    <linearGradient id="gold" x1="20" y1="18" x2="124" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD400"/>
+      <stop offset="1" stop-color="#FFB800"/>
+    </linearGradient>
+    <linearGradient id="bars" x1="80" y1="54" x2="80" y2="126" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD400"/>
+      <stop offset="1" stop-color="#414B57"/>
+    </linearGradient>
+  </defs>
+  <path d="M40 12H100L136 41V119L100 148H40L4 119V41L40 12Z" stroke="url(#gold)" stroke-width="5"/>
+  <path d="M29 108V47h20l31 36 31-36h20v61h-17V73l-34 41-34-41v35H29Z" fill="url(#gold)"/>
+  <rect x="45" y="91" width="8" height="31" rx="4" fill="url(#bars)"/>
+  <rect x="60" y="78" width="8" height="44" rx="4" fill="url(#bars)"/>
+  <rect x="75" y="65" width="8" height="57" rx="4" fill="url(#bars)"/>
+  <rect x="90" y="52" width="8" height="70" rx="4" fill="url(#bars)"/>
+</svg>
