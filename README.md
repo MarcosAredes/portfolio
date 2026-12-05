@@ -1,35 +1,26 @@
-# Portfólio MASS — V2 revisada
+# Portfólio MASS
 
-Versão técnica revisada do portfólio de Marcos Aredes.
+Cópia estática do portfólio de Marcos Aredes, com cases de Dados, BI e Automação.
 
-## Principais correções
+## Abrir localmente
+Na pasta raiz, execute `python -m http.server 8000` e abra http://localhost:8000/.
+O serviço de envio do formulário é o mesmo da página anterior; ele não foi acionado durante a revisão.
 
-- Nova logo em SVG com fundo realmente transparente e tipografia consistente em “MASS”.
-- Logo aplicada no header, menu mobile e footer.
-- Remoção de imagens, vídeos e arquivos duplicados sem uso.
-- Redução do projeto de aproximadamente 60 MB para menos de 150 KB, sem contar o currículo.
-- Ajuste do breakpoint do menu para evitar sobreposição em tablets e notebooks menores.
-- Menu mobile com controle de foco, tecla ESC, overlay, `aria-expanded`, `aria-hidden` e `inert`.
-- Formulário com labels acessíveis e campo anti-spam.
-- Animações progressivas com suporte a `prefers-reduced-motion`.
-- Destaque automático da seção atual no menu.
-- Metadados básicos de SEO, Open Graph e Schema.org.
-- Cards de projetos reescritos como cases reais, sem expor dados confidenciais.
-- Painel visual do hero identificado como demonstração.
+## O que mudou
+- Topo com os cases, currículos PT/EN e atalhos para GitHub e LinkedIn. O formulário para projetos freelancers foi mantido.
+- Páginas independentes em `projetos/` para o pipeline, o Radar Econômico e o IDC.
+- Demonstração reproduzível de tratamento de vendas em `demo/`, feita do zero com dados fictícios. Não contém arquivos internos nem métricas reais da GTM.
+- Previsão de demanda e inspeção visual estão descritas como próximos projetos, sem resultados inventados.
+- Os PDFs públicos não incluem telefone, salário ou benefícios. Confira cargo, datas e nível de inglês antes de publicar.
 
-## Estrutura
+## Executar o exemplo
+```
+python -m pip install -r demo/requirements.txt
+python demo/tratar_vendas.py demo/vendas.csv saida
+python -m unittest discover -s demo -v
+```
 
-- `index.html`: conteúdo e estrutura da página.
-- `portfolio.css`: identidade visual e responsividade.
-- `portfolio.js`: menu mobile, animações e navegação ativa.
-- `_img/logo-mass.svg`: logo principal transparente.
-- `_img/logo-mark.svg`: monograma.
-- `_img/curriculo.pdf`: currículo.
+O resultado esperado são 7 vendas válidas, 3 rejeições e R$ 224,50. Para experimentar PostgreSQL, execute `psql -d seu_banco_de_teste -f demo/postgres.sql` a partir da raiz. O script usa uma tabela temporária. Para o Power BI, use a saída `saida/resumo.csv`; nenhum arquivo PBIX está incluído.
 
-## Próximas melhorias recomendadas
-
-1. Substituir as miniaturas abstratas por prints reais e anonimizados dos projetos.
-2. Criar páginas individuais de estudo de caso.
-3. Adicionar links para repositórios ou demonstrações públicas.
-4. Escolher um único e-mail profissional para contato.
-5. Publicar em domínio próprio e configurar analytics e Search Console.
+## Idiomas
+A página inicial mantém português como padrão. Use o seletor **PT / EN** para trocar de idioma na página inicial ou nos três cases. A versão em inglês começa em `/en/` e pode ser compartilhada diretamente quando o site for publicado. As páginas compartilham os mesmos arquivos de currículo e a mesma demo.

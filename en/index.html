@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <meta name="description" content="Marcos Aredes’s portfolio in data analytics, Power BI, SQL and Python automation. Explore the case studies, demo and CV.">
+      <meta name="theme-color" content="#0F1115">
+      <meta name="author" content="Marcos Aredes">
+      <meta name="robots" content="index, follow">
+      <meta property="og:locale" content="en_US">
+      <meta property="og:type" content="website">
+      <meta property="og:title" content="Marcos Aredes | Data Analytics, BI and Automation">
+      <meta property="og:description" content="Case studies in BI, data preparation and automation with Python and SQL. Explore the demo and download the CV.">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&amp;family=Orbitron:wght@500;700;800&amp;display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="../portfolio.css">
+      <script src="https://kit.fontawesome.com/1d119343a4.js" crossorigin="anonymous" defer></script>
+      <script src="../portfolio.js" defer></script>
+      <link rel="shortcut icon" href="../_img/favicon.ico" type="image/x-icon">
+      <title>Marcos Aredes | Data Analytics, BI and Automation</title>
+      <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Marcos Aredes", "jobTitle": "Data and Business Intelligence Analyst", "email": "mailto:marcosaredessantos@gmail.com", "telephone": "+55 31 98734-2772", "sameAs": ["https://www.linkedin.com/in/marcos-aredes/", "https://github.com/MarcosAredes"], "knowsAbout": ["Data Science", "Power BI", "SQL", "PostgreSQL", "Python", "Machine Learning", "Process Automation"]}</script>
+   <link rel="alternate" hreflang="pt-BR" href="../">
+<link rel="alternate" hreflang="en" href="./">
+</head>
+   <body>
+      <a class="skip_link" href="#conteudo">Skip to main content</a>
+      <div class="bg-grid" aria-hidden="true"></div>
+
+      <header class="cabecalho">
+         <div class="interface nav_container">
+            <a class="logo" href="#inicio" aria-label="Back to top">
+               <img src="../_img/logo-mass-compact.svg" width="455" height="150" alt="MASS logo">
+            </a>
+
+            <nav class="menu_desktop" aria-label="Main navigation">
+               <ul>
+                  <li><a href="#inicio">Home</a></li>
+                  <li><a href="#servicos">Services</a></li>
+                  <li><a href="#projetos">Projects</a></li>
+                  <li><a href="#processo">Process</a></li>
+                  <li><a href="#sobre">About</a></li>
+                  <li><a href="#contato">Contact</a></li>
+               </ul>
+            </nav>
+
+            <a class="botao_nav" href="#projetos">View projects <i class="fa-solid fa-arrow-right"></i></a>
+
+            <button class="abrir_menu" id="abrir_menu" aria-label="Open menu" aria-controls="menu_mobile" aria-expanded="false">
+               <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <div class="menu_mobile" id="menu_mobile" aria-hidden="true">
+               <div class="menu_mobile_topo">
+                  <img src="../_img/logo-mass-compact.svg" width="455" height="150" alt="MASS logo">
+                  <button class="fechar_menu" id="fechar_menu" aria-label="Close menu">
+                     <i class="fa-solid fa-xmark"></i>
+                  </button>
+               </div>
+               <nav aria-label="Mobile menu">
+                  <ul>
+                     <li><a href="#inicio">Home</a></li>
+                     <li><a href="#servicos">Services</a></li>
+                     <li><a href="#projetos">Projects</a></li>
+                     <li><a href="#processo">Process</a></li>
+                     <li><a href="#sobre">About</a></li>
+                     <li><a href="#contato">Contact</a></li>
+                  </ul>
+               </nav>
+               <a class="botao_mobile" href="#projetos">View projects</a>
+            </div>
+            <div class="overlay_menu" id="overlay_menu"></div>
+         </div>
+      </header>
+
+      <main id="conteudo">
+         <div class="interface language-bar"><span class="language-switch" aria-label="Language"><a href="../" aria-label="Português" lang="pt-BR" hreflang="pt-BR">PT</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></span></div>
+         <section class="hero" id="inicio">
+            <div class="interface hero_grid">
+               <div class="hero_texto reveal">
+                  <p class="etiqueta">Marcos Aredes · Portfolio</p>
+                  <h1>Data analytics, <span>BI and automation.</span></h1>
+                  <p class="hero_descricao">I turn ERP reports, spreadsheets and APIs into reliable datasets and dashboards that support business decisions. I work with Python, SQL, PostgreSQL and Power BI.</p>
+                  <div class="hero_acoes">
+                     <a class="botao_principal" href="projects/sales-pipeline/">Explore the BI and Python case study <span aria-hidden="true">↗</span></a>
+                     <a class="botao_secundario" href="../_img/curriculo.pdf">Portuguese CV</a>
+                     <a class="botao_secundario" href="../_img/curriculo-en.pdf" lang="en">English CV</a>
+                  </div>
+                  <div class="hero_perfis">
+                     <a href="https://www.linkedin.com/in/marcos-aredes/">LinkedIn</a>
+                     <a href="https://github.com/MarcosAredes">GitHub</a>
+                  </div>
+               </div>
+               <aside class="hero_painel reveal feature-case" aria-labelledby="case-destaque">
+                  <div class="project_meta"><span>Featured case study</span><span>Demo with synthetic data</span></div>
+                  <h2 id="case-destaque">From spreadsheet to sales dashboard</h2>
+                  <p>See how a sample dataset is standardized, deduplicated and validated before it feeds the dashboard.</p>
+                  <ol class="case_flow" aria-label="Demo steps">
+                     <li>CSV</li><li>Python</li><li>PostgreSQL</li><li>KPIs</li>
+                  </ol>
+                  <div class="feature-metrics">
+                     <div><strong>10</strong><span>Input rows</span></div>
+                     <div><strong>7</strong><span>Valid sales</span></div>
+                     <div><strong>3</strong><span>Rejected rows</span></div>
+                  </div>
+                  <a class="case_link" href="projects/sales-pipeline/#demonstracao">See validation rules and sample data <span aria-hidden="true">↗</span></a>
+               </aside>
+            </div>
+         </section>
+
+         <section class="stack strip">
+            <div class="interface stack_grid reveal">
+               <div>
+                  <i class="fa-solid fa-chart-simple"></i><span>Power BI</span>
+               </div>
+               <div><i class="fa-solid fa-database"></i><span>SQL</span></div>
+               <div>
+                  <i class="fa-solid fa-server"></i><span>PostgreSQL</span>
+               </div>
+               <div><i class="fa-brands fa-python"></i><span>Python</span></div>
+               <div>
+                  <i class="fa-solid fa-file-excel"></i><span>Excel</span>
+               </div>
+               <div>
+                  <i class="fa-solid fa-brain"></i><span>Machine Learning</span>
+               </div>
+            </div>
+         </section>
+
+         <section class="projetos" id="projetos">
+            <div class="interface section_grid projects_layout">
+               <div class="section_intro reveal">
+                  <p class="etiqueta">Featured projects</p>
+                  <h2>Projects built to solve real problems</h2>
+                  <p>
+                     Case studies in BI, automation and analytics. Demos use synthetic or public data. Projects still in progress are labeled.
+                  </p>
+                  <a class="botao_secundario inline" href="#contato">Discuss a project
+                     <i class="fa-solid fa-arrow-right"></i></a>
+               </div>
+
+               <div class="projetos_grid reveal">
+                  <article class="card_projeto">
+                     <div class="thumb thumb_dashboard">
+                        <div class="thumb_top">
+                           <span></span><span></span><span></span>
+                        </div>
+                        <div class="thumb_chart"></div>
+                        <div class="thumb_bottom">
+                           <div class="circle_chart"></div>
+                           <div class="mini_bars">
+                              <i></i><i></i><i></i><i></i>
+                           </div>
+                        </div>
+                     </div>
+                     <div class="project_meta"><span>Real-world case</span><span>BI &amp; Data Engineering</span></div>
+                     <h3>Sales Data Pipeline and Dashboard</h3>
+                     <p>
+                        Automated extraction, transformation and loading from the ERP into PostgreSQL, with reporting in Power BI, business rules and data quality checks.
+                     </p>
+                     <ul>
+                        <li>Power BI</li>
+                        <li>PostgreSQL</li>
+                        <li>Python</li>
+                        <li>DAX</li>
+                     </ul>
+                     <a class="case_link" href="projects/sales-pipeline/">
+                        View case study <i class="fa-solid fa-arrow-right"></i>
+                     </a>
+                  </article>
+
+                  <article class="card_projeto">
+                     <div class="thumb thumb_automation">
+                        <div class="code_window">
+                           <span></span><span></span><span></span><span></span><span></span><span></span>
+                        </div>
+                        <div class="flow_nodes"><i></i><i></i><i></i></div>
+                     </div>
+                     <div class="project_meta"><span>Real-world case</span><span>APIs &amp; Analytics</span></div>
+                     <h3>Economic Dashboard and Regional Score</h3>
+                     <p>
+                        The application combines Central Bank of Brazil time series with IBGE data, stores historical data in PostgreSQL and produces scores and recommendations for 11 commercial regions in Minas Gerais.
+                     </p>
+                     <ul>
+                        <li>Python</li>
+                        <li>PostgreSQL</li>
+                        <li>APIs</li>
+                        <li>ETL</li>
+                     </ul>
+                     <a class="case_link" href="projects/economic-dashboard/">
+                        View case study <i class="fa-solid fa-arrow-right"></i>
+                     </a>
+                  </article>
+
+                  <article class="card_projeto">
+                     <div class="thumb thumb_ml">
+                        <div class="scatter">
+                           <b class="y"></b><b class="b"></b><b class="y"></b><b class="b"></b><b class="y"></b><b class="b"></b><b class="y"></b><b class="b"></b><b class="y"></b><b class="b"></b> <b class="y"></b><b class="b"></b><b class="y"></b><b class="b"></b><b class="y"></b><b class="b"></b>
+                        </div>
+                     </div>
+                     <div class="project_meta"><span>In progress</span><span>Econometrics &amp; ML</span></div>
+                     <h3>Regional Demand Modelling</h3>
+                     <p>
+                        An index that combines income, population, consumption, sales channels and economic variables to assess regional demand and explore scenarios.
+                     </p>
+                     <ul>
+                        <li>Python</li>
+                        <li>Statistics</li>
+                        <li>Econometrics</li>
+                        <li>Machine Learning</li>
+                     </ul>
+                     <a class="case_link" href="projects/demand-forecasting/">
+                        View case study <i class="fa-solid fa-arrow-right"></i>
+                     </a>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <section class="servicos" id="servicos">
+            <div class="interface section_grid">
+               <div class="section_intro reveal">
+                  <p class="etiqueta">Services</p>
+                  <h2>Services for data projects</h2>
+                  <p>
+                     I turn scattered data into clear reports, faster workflows and better-informed decisions.
+                  </p>
+               </div>
+
+               <div class="cards_grid reveal">
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-chart-column"></i><span>01</span>
+                     </div>
+                     <h3>Power BI Dashboards</h3>
+                     <p>
+                        Interactive dashboards for KPIs, targets, sales, inventory and performance.
+                     </p>
+                     <a href="#contato">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-database"></i><span>02</span>
+                     </div>
+                     <h3>SQL &amp; PostgreSQL</h3>
+                     <p>
+                        Queries, data modelling, table design, integrations and data preparation for BI and reporting.
+                     </p>
+                     <a href="#contato">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-brands fa-python"></i><span>03</span>
+                     </div>
+                     <h3>Python Automation</h3>
+                     <p>
+                        Automate recurring tasks, clean data, consolidate files and generate reports at scale.
+                     </p>
+                     <a href="#contato">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-file-excel"></i><span>04</span>
+                     </div>
+                     <h3>Excel &amp; Reporting</h3>
+                     <p>
+                        Organized spreadsheets, management reports, formulas, pivot tables and practical controls for daily work.
+                     </p>
+                     <a href="#contato">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-brain"></i><span>05</span>
+                     </div>
+                     <h3>Data Science &amp; ML</h3>
+                     <p>
+                        Exploring predictive models, classification, regression, clustering and score validation to produce forecasts and insights.
+                     </p>
+                     <a href="#contato">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+                  <article class="card_servico">
+                     <div class="card_head">
+                        <i class="fa-solid fa-globe"></i><span>06</span>
+                     </div>
+                     <h3>APIs &amp; Web Scraping</h3>
+                     <p>
+                        Integrate APIs and collect web data for analytics, monitoring and automation.
+                     </p>
+                     <a href="#contato">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <section class="resultados" id="resultados">
+            <div class="interface resultados_wrap reveal">
+               <div class="resultados_intro">
+                  <p class="etiqueta">Results and technical skills</p>
+                  <h2>From raw data to decisions</h2>
+                  <p>Projects that combine engineering, analytics and business insight, with an emphasis on reliability and practical use.</p>
+               </div>
+               <div class="resultados_grid">
+                  <article><strong>Data quality</strong><span>standardization, validation and reconciliation</span></article>
+                  <article><strong>11</strong><span>commercial regions analyzed in Minas Gerais</span></article>
+                  <article><strong>4</strong><span>economic time series integrated from the Central Bank of Brazil</span></article>
+                  <article><strong>1 pipeline</strong><span>ERP → Python → PostgreSQL → Power BI</span></article>
+               </div>
+            </div>
+         </section>
+
+         <section class="processo" id="processo">
+            <div class="interface section_grid process_layout">
+               <div class="section_intro reveal">
+                  <p class="etiqueta">My process</p>
+                  <h2>How I deliver</h2>
+                  <p>
+                     From defining the problem to the final handover, I focus on building solutions that are clear, useful and easy to use.
+                  </p>
+               </div>
+               <div class="passos_grid reveal">
+                  <article class="passo">
+                     <span><i class="fa-regular fa-comments"></i></span>
+                     <h3>1. Discovery</h3>
+                     <p>
+                        I identify the workflow problem, where the data comes from and what the result needs to achieve.
+                     </p>
+                  </article>
+                  <article class="passo">
+                     <span><i class="fa-solid fa-database"></i></span>
+                     <h3>2. Data preparation</h3>
+                     <p>
+                        I collect, clean, organize, standardize and validate the data.
+                     </p>
+                  </article>
+                  <article class="passo">
+                     <span><i class="fa-solid fa-chart-line"></i></span>
+                     <h3>3. Analysis and modelling</h3>
+                     <p>
+                        I build analyses, queries, dashboards, automations or quantitative models based on the goal.
+                     </p>
+                  </article>
+                  <article class="passo">
+                     <span><i class="fa-solid fa-rocket"></i></span>
+                     <h3>4. Delivery</h3>
+                     <p>
+                        I deliver the solution with support, basic documentation and instructions for using it.
+                     </p>
+                  </article>
+               </div>
+            </div>
+         </section>
+
+         <section class="sobre" id="sobre">
+            <div class="interface sobre_grid">
+               <div class="sobre_card reveal">
+                  <div class="perfil_badge perfil_pronto" aria-label="Professional profile">
+                     <div class="perfil_iniciais">MA</div>
+                     <span>Marcos Aredes</span>
+                  </div>
+                  <div class="sobre_texto">
+                     <p class="etiqueta">About me</p>
+                     <h2>Hi, I’m <span>Marcos Aredes.</span></h2>
+                     <p>
+                        I work in data analytics, business intelligence and process automation. I use Power BI, Excel, SQL, PostgreSQL and Python to turn messy data into clear information for decision-making.
+                     </p>
+                     <p>
+                        I also study Software Engineering and Economics, bringing together technology, data and business context to build practical, reliable solutions.
+                     </p>
+                     <div class="info_tags">
+                        <span><i class="fa-solid fa-briefcase"></i> Data &amp; BI Analyst</span>
+                        <span><i class="fa-solid fa-laptop-code"></i>
+                           Freelancer</span>
+                        <span><i class="fa-solid fa-bullseye"></i> Results-oriented</span>
+                     </div>
+                  </div>
+               </div>
+
+               <div class="sobre_lateral reveal">
+                  <div class="bio_box">
+                     <h3>Core skills</h3>
+                     <div class="tags">
+                        <span>Power BI</span><span>SQL</span><span>PostgreSQL</span><span>Python</span><span>Excel</span><span>Pandas</span><span>Automation</span><span>Machine Learning</span><span>ETL</span><span>APIs</span><span>Web Scraping</span><span>Dashboards</span>
+                     </div>
+                  </div>
+                  <div class="bio_box info_list">
+                     <div>
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                           <strong>Education</strong><span>Software Engineering &amp; Economics</span>
+                        </div>
+                     </div>
+                     <div>
+                        <i class="fa-solid fa-diagram-project"></i>
+                        <div>
+                           <strong>Experience</strong><span>Commercial intelligence, sales analysis, dashboards, ERP and CRM integration, and data automation</span>
+                        </div>
+                     </div>
+                     <div>
+                        <i class="fa-solid fa-lightbulb"></i>
+                        <div>
+                           <strong>Goal</strong><span>Help companies make better decisions with reliable data.</span>
+                        </div>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </section>
+
+         <section class="cta_contato" id="contato">
+            <div class="interface contato_wrap reveal">
+               <div class="cta_texto">
+                  <p class="etiqueta">Contact</p>
+                  <h2>
+                     Let’s turn your data into
+                     <span>a competitive advantage.</span>
+                  </h2>
+                  <p>
+                     Need to organize data, automate a task or get more out of your KPIs? Tell me what you’re working on. Use the form to request a quote.
+                  </p>
+                  <div class="cta_links">
+                     <a class="mini_cta" href="mailto:marcosaredessantos@gmail.com?subject=Enquiry+from+the+MASS+portfolio"><i class="fa-regular fa-envelope"></i>
+                        marcosaredessantos@gmail.com</a>
+                     <a class="mini_cta destaque_whatsapp" href="https://wa.me/5531987342772?text=Hi+Marcos%21+I+saw+your+portfolio+and+would+like+to+discuss+a+project." target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                     </a>
+                     <a class="mini_cta" href="../_img/curriculo.pdf" target="_blank" rel="noopener noreferrer"><i class="fa-regular fa-file-lines"></i> View Portuguese CV</a>
+                     <a class="mini_cta" href="../_img/curriculo-en.pdf" lang="en">View CV in English</a>
+                  </div>
+               </div>
+
+               <form method="post" action="https://formsubmit.co/marcosaredessantos@gmail.com" aria-label="Contact form">
+                  <input type="hidden" name="_captcha" value="false">
+                  <input type="hidden" name="_template" value="table">
+                  <input class="campo_armadilha" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+                  <input type="hidden" name="_subject" value="New enquiry from the MASS portfolio">
+                  <label class="sr_only" for="nome">Your name</label>
+                  <input id="nome" type="text" name="nome" placeholder="Your name" autocomplete="name" required>
+                  <label class="sr_only" for="email">Your email</label>
+                  <input id="email" type="email" name="email" placeholder="Your email" autocomplete="email" required>
+                  <label class="sr_only" for="assunto">Project subject</label>
+                  <input id="assunto" type="text" name="assunto" placeholder="Project subject" autocomplete="off">
+                  <label class="sr_only" for="mensagem">Message</label>
+                  <textarea id="mensagem" name="mensagem" placeholder="Briefly describe what you need" required></textarea>
+                  <button type="submit" class="botao_principal full">
+                     Send message <i class="fa-solid fa-paper-plane"></i>
+                  </button>
+               </form>
+            </div>
+         </section>
+
+      </main>
+
+      <footer>
+         <div class="interface footer_grid">
+            <div class="footer_brand">
+               <img src="../_img/logo-mass.svg" width="760" height="180" alt="MASS logo">
+               <p>
+                  Data analytics, SQL, BI, automation and machine learning for better business decisions.
+               </p>
+            </div>
+            <div class="footer_links">
+               <a href="#servicos">Services</a>
+               <a href="#projetos">Projects</a>
+               <a href="#sobre">About</a>
+               <a href="#contato">Contact</a>
+            </div>
+            <div class="social">
+               <a href="https://www.linkedin.com/in/marcos-aredes/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+               <a href="https://github.com/MarcosAredes" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+               <a href="mailto:marcosaredessantos@gmail.com?subject=Enquiry+from+the+MASS+portfolio" aria-label="Email"><i class="fa-regular fa-envelope"></i></a>
+            </div>
+         </div>
+         <div class="interface footer_bottom">
+            © <span id="ano_atual">2026</span> Marcos Aredes. All rights reserved.
+         </div>
+      </footer>
+   </body>
+</html>

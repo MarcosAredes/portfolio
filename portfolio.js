@@ -100,30 +100,3 @@ if ("IntersectionObserver" in window && secoes.length) {
 
 const anoAtual = document.getElementById("ano_atual");
 if (anoAtual) anoAtual.textContent = String(new Date().getFullYear());
-
-// Estudos de caso em modais acessíveis.
-const botoesCase = document.querySelectorAll("[data-modal]");
-const modaisCase = document.querySelectorAll(".case_modal");
-
-botoesCase.forEach((botao) => {
-  botao.addEventListener("click", () => {
-    const modal = document.getElementById(botao.dataset.modal || "");
-    if (!(modal instanceof HTMLDialogElement)) return;
-    modal.showModal();
-    modal.querySelector(".modal_close")?.focus();
-  });
-});
-
-modaisCase.forEach((modal) => {
-  modal.querySelector(".modal_close")?.addEventListener("click", () => modal.close());
-
-  modal.addEventListener("click", (event) => {
-    const rect = modal.getBoundingClientRect();
-    const clicouFora =
-      event.clientX < rect.left ||
-      event.clientX > rect.right ||
-      event.clientY < rect.top ||
-      event.clientY > rect.bottom;
-    if (clicouFora) modal.close();
-  });
-});

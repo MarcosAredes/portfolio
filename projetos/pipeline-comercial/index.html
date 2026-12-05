@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipeline comercial e dashboard de vendas | Marcos Aredes</title>
+<meta name="description" content="Da extração no ERP aos indicadores no Power BI, com regras de validação para manter o painel confiável.">
+<link rel="icon" href="../../_img/favicon.ico">
+<link rel="stylesheet" href="../../portfolio.css">
+<link rel="alternate" hreflang="pt-BR" href="./">
+<link rel="alternate" hreflang="en" href="../../en/projects/sales-pipeline/">
+</head>
+<body>
+<a class="skip_link" href="#principal">Ir para o conteúdo</a>
+<nav class="project-nav" aria-label="Portfólio"><a href="../../">MASS · Portfólio</a><a href="../../#projetos">Todos os projetos</a><a href="../../_img/curriculo.pdf">Currículo PT</a><a href="../../_img/curriculo-en.pdf" lang="en">CV EN</a><span class="language-switch" aria-label="Idioma"><a href="./" aria-current="page" aria-label="Português">PT</a><a href="../../en/projects/sales-pipeline/" lang="en" hreflang="en" aria-label="English">EN</a></span></nav>
+<main class="case-page" id="principal">
+<header><p class="etiqueta">Case profissional · BI e engenharia de dados</p><h1>Pipeline comercial e dashboard de vendas</h1><p class="modal_lead">Da extração no ERP aos indicadores no Power BI, com regras de validação para manter o painel confiável.</p></header>
+<section class="case-section"><h2>Problema</h2><p>As atualizações comerciais envolviam arquivos de origens diferentes e regras dispersas. Divergências entre a base e os indicadores dificultavam a conferência.</p></section>
+<section class="case-section"><h2>Minha contribuição</h2><p>Estruturei rotinas de extração, padronização, validação e carga em PostgreSQL e a camada de análise no Power BI. O fluxo documenta regras de negócio e permite conferir a base antes de publicar os indicadores.</p><p><strong>Fluxo:</strong> ERP → Python → PostgreSQL → Power BI.</p></section>
+<section class="case-section" id="demonstracao"><p class="etiqueta">Demonstração pública · dados fictícios</p><h2>O que entra, o que sai e por quê</h2>
+<p>A amostra abaixo é independente do projeto da GTM. Não usa dados, métricas, credenciais nem código interno. Cada pedido do exemplo tem uma única linha.</p>
+<p class="case-demo-summary"><strong>10</strong> linhas recebidas · <strong>7</strong> válidas · <strong>3</strong> separadas · <strong>R$ 224,50</strong> em vendas válidas.</p>
+<div class="case-table"><table><caption>Resumo gerado pela rotina Python</caption><thead><tr><th scope="col">Produto</th><th scope="col">Pedidos</th><th scope="col">Receita</th></tr></thead><tbody>
+<tr><th scope="row">Café</th><td>3</td><td>R$ 87,50</td></tr><tr><th scope="row">Arroz</th><td>2</td><td>R$ 80,00</td></tr><tr><th scope="row">Feijão</th><td>2</td><td>R$ 57,00</td></tr></tbody></table></div>
+<details><summary>Ver as três rejeições</summary><ul><li>A02: linha duplicada após padronizar espaços.</li><li>A05: quantidade negativa.</li><li>A08: preço ausente.</li></ul></details></section>
+<section class="case-section"><h2>Reproduzir o exemplo</h2><ul>
+<li><a href="../../demo/vendas.csv" download>Baixar CSV de exemplo</a></li>
+<li><a href="../../demo/tratar_vendas.py" download>Baixar código Python</a></li>
+<li><a href="../../demo/requirements.txt" download>Baixar dependências</a></li>
+<li><a href="../../demo/postgres.sql" download>Baixar carga e consulta PostgreSQL</a></li></ul>
+<pre><code>python -m pip install -r demo/requirements.txt
+python demo/tratar_vendas.py demo/vendas.csv saida</code></pre>
+<p>Se tiver um banco de teste configurado, execute <code>psql -d seu_banco_de_teste -f demo/postgres.sql</code>. O resumo também sai em CSV, pronto para usar no Power BI.</p></section>
+<footer class="project-nav"><a href="../../#contato">Falar com Marcos</a><a href="https://github.com/MarcosAredes">GitHub</a></footer>
+</main>
+</body></html>
