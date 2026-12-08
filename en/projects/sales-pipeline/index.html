@@ -7,23 +7,52 @@
 <meta name="description" content="From ERP extracts to Power BI KPIs, with validation rules to keep the dashboard reliable.">
 <link rel="icon" href="../../../_img/favicon.ico">
 <link rel="stylesheet" href="../../../portfolio.css">
+<link rel="stylesheet" href="../../../pipeline-case.css">
 <link rel="alternate" hreflang="pt-BR" href="../../../projetos/pipeline-comercial/">
 <link rel="alternate" hreflang="en" href="./">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sales Data Pipeline | BI Case Study">
+<meta property="og:description" content="From ERP to Power BI, with a data validation and sales dashboard demo using synthetic data.">
+<meta property="og:url" content="https://m4ss.netlify.app/en/projects/sales-pipeline/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://m4ss.netlify.app/_img/pipeline-cover-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Sales Data Pipeline | BI Case Study">
 </head>
 <body>
 <a class="skip_link" href="#principal">Skip to content</a>
-<nav class="project-nav" aria-label="Portfolio"><a href="../../">MASS · Portfolio</a><a href="../../#projetos">All projects</a><a href="../../../_img/curriculo.pdf">Portuguese CV</a><a href="../../../_img/curriculo-en.pdf" lang="en">English CV</a><span class="language-switch" aria-label="Language"><a href="../../../projetos/pipeline-comercial/" aria-label="Português" lang="pt-BR" hreflang="pt-BR">PT</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></span></nav>
-<main class="case-page" id="principal">
-<header><p class="etiqueta">Professional case · BI and data engineering</p><h1>Sales data pipeline and dashboard</h1><p class="modal_lead">From ERP extracts to Power BI KPIs, with validation rules to keep the dashboard reliable.</p></header>
+<nav class="project-nav pc-nav" aria-label="Portfolio"><a href="../../">MASS · Portfolio</a><a href="../../#projetos">All projects</a><a href="../../../_img/curriculo.pdf">Portuguese CV</a><a href="../../../_img/curriculo-en.pdf" lang="en">English CV</a><span class="language-switch" aria-label="Language"><a href="../../../projetos/pipeline-comercial/" aria-label="Português" lang="pt-BR" hreflang="pt-BR">PT</a><a href="./" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a></span></nav>
+<main class="case-page pc-page" id="principal">
+<header class="pc-hero">
+ <div class="pc-intro">
+  <p class="pc-kicker">PROFESSIONAL CASE / BUSINESS INTELLIGENCE</p>
+  <h1>Sales data pipeline <span>and dashboard</span></h1>
+  <p class="modal_lead">From ERP to Power BI: extracting, cleaning and validating data before it becomes sales KPIs.</p>
+  <div class="pc-actions"><a class="pc-button" href="#demonstracao">Explore the demo <span aria-hidden="true">↓</span></a><a href="#pipeline">See the pipeline</a></div>
+ </div>
+ <figure class="pc-dashboard">
+  <figcaption><span class="pc-badge">Synthetic data</span><span class="pc-dash-name">Revenue by product</span></figcaption>
+  <p class="pc-total">BRL 224.50</p>
+  <p class="pc-total-label">Revenue from valid sales in the sample</p>
+  <dl class="pc-bars"><div class="pc-bar"><dt>Coffee</dt><dd><span class="pc-track" aria-hidden="true"><span style="--bar:100%"></span></span><strong>BRL 87.50</strong></dd></div><div class="pc-bar"><dt>Rice</dt><dd><span class="pc-track" aria-hidden="true"><span style="--bar:91.43%"></span></span><strong>BRL 80.00</strong></dd></div><div class="pc-bar"><dt>Beans</dt><dd><span class="pc-track" aria-hidden="true"><span style="--bar:65.14%"></span></span><strong>BRL 57.00</strong></dd></div></dl>
+ </figure>
+</header>
+<section class="pc-flow" id="pipeline" aria-labelledby="pipeline-title">
+ <h2 id="pipeline-title">From order to KPI</h2>
+ <ol><li><span class="pc-step-number" aria-hidden="true">01</span><strong>ERP</strong><span>Extract orders</span></li><li><span class="pc-step-number" aria-hidden="true">02</span><strong>Python</strong><span>Clean and validate</span></li><li><span class="pc-step-number" aria-hidden="true">03</span><strong>PostgreSQL</strong><span>Load valid records</span></li><li><span class="pc-step-number" aria-hidden="true">04</span><strong>Power BI</strong><span>Build sales KPIs</span></li></ol>
+</section>
+<div class="pc-context">
 <section class="case-section"><h2>The problem</h2><p>Commercial reporting used files from different sources and business rules scattered across them. Discrepancies between the underlying data and the KPIs made reconciliation harder.</p></section>
-<section class="case-section"><h2>My contribution</h2><p>I built workflows for extracting, standardizing, validating and loading data into PostgreSQL and the analytical layer in Power BI. The pipeline documents business rules and makes it possible to verify the data before publishing KPIs.</p><p><strong>Pipeline:</strong> ERP → Python → PostgreSQL → Power BI.</p></section>
+<section class="case-section"><h2>My contribution</h2><p>I built workflows for extracting, standardizing, validating and loading data into PostgreSQL and the analytical layer in Power BI. The pipeline documents business rules and makes it possible to verify the data before publishing KPIs.</p></section>
+</div>
 <section class="case-section" id="demonstracao"><p class="etiqueta">Public demo · synthetic data</p><h2>Which rows pass validation, and why?</h2>
 <p>This standalone sample does not use GTM data, metrics, credentials or code. Each order in the example has one line.</p>
-<p class="case-demo-summary"><strong>10</strong> input rows · <strong>7</strong> valid · <strong>3</strong> rejected · <strong>BRL 224.50</strong> in valid sales.</p>
+<dl class="pc-metrics"><div><dt>Input rows</dt><dd>10</dd></div><div><dt>Valid rows</dt><dd>7</dd></div><div><dt>Rejected rows</dt><dd>3</dd></div></dl>
 <div class="case-table"><table><caption>Summary generated by the Python script</caption><thead><tr><th scope="col">Product</th><th scope="col">Orders</th><th scope="col">Revenue</th></tr></thead><tbody>
 <tr><th scope="row">Coffee</th><td>3</td><td>BRL 87.50</td></tr><tr><th scope="row">Rice</th><td>2</td><td>BRL 80.00</td></tr><tr><th scope="row">Beans</th><td>2</td><td>BRL 57.00</td></tr></tbody></table></div>
 <details><summary>See the three rejected rows</summary><ul><li>A02: duplicate after trimming whitespace.</li><li>A05: negative quantity.</li><li>A08: missing price.</li></ul></details></section>
-<section class="case-section"><h2>Run the demo</h2><ul>
+<section class="case-section pc-reproduce" id="downloads"><h2>Run the demo</h2><ul>
 <li><a href="../../../demo/vendas.csv" download>Download the sample CSV</a></li>
 <li><a href="../../../demo/tratar_vendas.py" download>Download the Python script</a></li>
 <li><a href="../../../demo/requirements.txt" download>Download requirements</a></li>

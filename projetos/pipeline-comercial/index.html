@@ -7,23 +7,52 @@
 <meta name="description" content="Da extração no ERP aos indicadores no Power BI, com regras de validação para manter o painel confiável.">
 <link rel="icon" href="../../_img/favicon.ico">
 <link rel="stylesheet" href="../../portfolio.css">
+<link rel="stylesheet" href="../../pipeline-case.css">
 <link rel="alternate" hreflang="pt-BR" href="./">
 <link rel="alternate" hreflang="en" href="../../en/projects/sales-pipeline/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pipeline comercial | Case de BI">
+<meta property="og:description" content="Do ERP ao Power BI, com uma demonstração de validação e dashboard de vendas usando dados fictícios.">
+<meta property="og:url" content="https://m4ss.netlify.app/projetos/pipeline-comercial/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://m4ss.netlify.app/_img/pipeline-cover-pt.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pipeline comercial | Case de BI">
 </head>
 <body>
 <a class="skip_link" href="#principal">Ir para o conteúdo</a>
-<nav class="project-nav" aria-label="Portfólio"><a href="../../">MASS · Portfólio</a><a href="../../#projetos">Todos os projetos</a><a href="../../_img/curriculo.pdf">Currículo PT</a><a href="../../_img/curriculo-en.pdf" lang="en">CV EN</a><span class="language-switch" aria-label="Idioma"><a href="./" aria-current="page" aria-label="Português">PT</a><a href="../../en/projects/sales-pipeline/" lang="en" hreflang="en" aria-label="English">EN</a></span></nav>
-<main class="case-page" id="principal">
-<header><p class="etiqueta">Case profissional · BI e engenharia de dados</p><h1>Pipeline comercial e dashboard de vendas</h1><p class="modal_lead">Da extração no ERP aos indicadores no Power BI, com regras de validação para manter o painel confiável.</p></header>
+<nav class="project-nav pc-nav" aria-label="Portfólio"><a href="../../">MASS · Portfólio</a><a href="../../#projetos">Todos os projetos</a><a href="../../_img/curriculo.pdf">Currículo PT</a><a href="../../_img/curriculo-en.pdf" lang="en">CV EN</a><span class="language-switch" aria-label="Idioma"><a href="./" aria-current="page" aria-label="Português">PT</a><a href="../../en/projects/sales-pipeline/" lang="en" hreflang="en" aria-label="English">EN</a></span></nav>
+<main class="case-page pc-page" id="principal">
+<header class="pc-hero">
+ <div class="pc-intro">
+  <p class="pc-kicker">CASE PROFISSIONAL / BUSINESS INTELLIGENCE</p>
+  <h1>Pipeline comercial e <span>dashboard de vendas</span></h1>
+  <p class="modal_lead">Do ERP ao Power BI: extração, tratamento e validação dos dados antes de virarem indicadores de vendas.</p>
+  <div class="pc-actions"><a class="pc-button" href="#demonstracao">Ver demonstração <span aria-hidden="true">↓</span></a><a href="#pipeline">Entender o fluxo</a></div>
+ </div>
+ <figure class="pc-dashboard">
+  <figcaption><span class="pc-badge">Dados fictícios</span><span class="pc-dash-name">Receita por produto</span></figcaption>
+  <p class="pc-total">R$ 224,50</p>
+  <p class="pc-total-label">Receita das vendas válidas na amostra</p>
+  <dl class="pc-bars"><div class="pc-bar"><dt>Café</dt><dd><span class="pc-track" aria-hidden="true"><span style="--bar:100%"></span></span><strong>R$ 87,50</strong></dd></div><div class="pc-bar"><dt>Arroz</dt><dd><span class="pc-track" aria-hidden="true"><span style="--bar:91.43%"></span></span><strong>R$ 80,00</strong></dd></div><div class="pc-bar"><dt>Feijão</dt><dd><span class="pc-track" aria-hidden="true"><span style="--bar:65.14%"></span></span><strong>R$ 57,00</strong></dd></div></dl>
+ </figure>
+</header>
+<section class="pc-flow" id="pipeline" aria-labelledby="pipeline-title">
+ <h2 id="pipeline-title">Do pedido ao indicador</h2>
+ <ol><li><span class="pc-step-number" aria-hidden="true">01</span><strong>ERP</strong><span>Extração dos pedidos</span></li><li><span class="pc-step-number" aria-hidden="true">02</span><strong>Python</strong><span>Padronização e validação</span></li><li><span class="pc-step-number" aria-hidden="true">03</span><strong>PostgreSQL</strong><span>Carga dos dados válidos</span></li><li><span class="pc-step-number" aria-hidden="true">04</span><strong>Power BI</strong><span>Indicadores de vendas</span></li></ol>
+</section>
+<div class="pc-context">
 <section class="case-section"><h2>Problema</h2><p>As atualizações comerciais envolviam arquivos de origens diferentes e regras dispersas. Divergências entre a base e os indicadores dificultavam a conferência.</p></section>
-<section class="case-section"><h2>Minha contribuição</h2><p>Estruturei rotinas de extração, padronização, validação e carga em PostgreSQL e a camada de análise no Power BI. O fluxo documenta regras de negócio e permite conferir a base antes de publicar os indicadores.</p><p><strong>Fluxo:</strong> ERP → Python → PostgreSQL → Power BI.</p></section>
+<section class="case-section"><h2>Minha contribuição</h2><p>Estruturei rotinas de extração, padronização, validação e carga em PostgreSQL e a camada de análise no Power BI. O fluxo documenta regras de negócio e permite conferir a base antes de publicar os indicadores.</p></section>
+</div>
 <section class="case-section" id="demonstracao"><p class="etiqueta">Demonstração pública · dados fictícios</p><h2>O que entra, o que sai e por quê</h2>
 <p>A amostra abaixo é independente do projeto da GTM. Não usa dados, métricas, credenciais nem código interno. Cada pedido do exemplo tem uma única linha.</p>
-<p class="case-demo-summary"><strong>10</strong> linhas recebidas · <strong>7</strong> válidas · <strong>3</strong> separadas · <strong>R$ 224,50</strong> em vendas válidas.</p>
+<dl class="pc-metrics"><div><dt>Linhas recebidas</dt><dd>10</dd></div><div><dt>Linhas válidas</dt><dd>7</dd></div><div><dt>Linhas rejeitadas</dt><dd>3</dd></div></dl>
 <div class="case-table"><table><caption>Resumo gerado pela rotina Python</caption><thead><tr><th scope="col">Produto</th><th scope="col">Pedidos</th><th scope="col">Receita</th></tr></thead><tbody>
 <tr><th scope="row">Café</th><td>3</td><td>R$ 87,50</td></tr><tr><th scope="row">Arroz</th><td>2</td><td>R$ 80,00</td></tr><tr><th scope="row">Feijão</th><td>2</td><td>R$ 57,00</td></tr></tbody></table></div>
 <details><summary>Ver as três rejeições</summary><ul><li>A02: linha duplicada após padronizar espaços.</li><li>A05: quantidade negativa.</li><li>A08: preço ausente.</li></ul></details></section>
-<section class="case-section"><h2>Reproduzir o exemplo</h2><ul>
+<section class="case-section pc-reproduce" id="downloads"><h2>Reproduzir o exemplo</h2><ul>
 <li><a href="../../demo/vendas.csv" download>Baixar CSV de exemplo</a></li>
 <li><a href="../../demo/tratar_vendas.py" download>Baixar código Python</a></li>
 <li><a href="../../demo/requirements.txt" download>Baixar dependências</a></li>
