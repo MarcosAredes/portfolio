@@ -1,0 +1,9 @@
+{
+  "municipalities": "https://servicodados.ibge.gov.br/api/v1/localidades/estados/31/municipios",
+  "geometry": "https://servicodados.ibge.gov.br/api/v3/malhas/estados/31?formato=application%2Fvnd.geo%2Bjson&qualidade=minima&intrarregiao=municipio",
+  "population": "https://servicodados.ibge.gov.br/api/v3/agregados/4714/periodos/2022/variaveis/93?localidades=N6%5BN3%5B31%5D%5D",
+  "gdp": "https://servicodados.ibge.gov.br/api/v3/agregados/5938/periodos/2022/variaveis/37?localidades=N6%5BN3%5B31%5D%5D",
+  "selic": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.432/dados/ultimos/60?formato=json",
+  "ipca": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados/ultimos/12?formato=json",
+  "usd": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/60?formato=json"
+}

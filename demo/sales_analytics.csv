@@ -1,0 +1,109 @@
+month,region,category,orders,units,revenue
+1,Metropolitana,Alimentos,162,324,10368
+1,Metropolitana,Bebidas,84,336,6048
+1,Metropolitana,Higiene,112,336,8064
+1,Interior,Alimentos,98,196,6272
+1,Interior,Bebidas,150,300,5400
+1,Interior,Higiene,156,780,18720
+1,Zona da Mata,Alimentos,85,170,5440
+1,Zona da Mata,Bebidas,92,276,4968
+1,Zona da Mata,Higiene,110,220,5280
+2,Metropolitana,Alimentos,158,474,15168
+2,Metropolitana,Bebidas,170,850,15300
+2,Metropolitana,Higiene,115,575,13800
+2,Interior,Alimentos,162,648,20736
+2,Interior,Bebidas,87,261,4698
+2,Interior,Higiene,141,564,13536
+2,Zona da Mata,Alimentos,122,366,11712
+2,Zona da Mata,Bebidas,114,456,8208
+2,Zona da Mata,Higiene,100,200,4800
+3,Metropolitana,Alimentos,141,282,9024
+3,Metropolitana,Bebidas,138,552,9936
+3,Metropolitana,Higiene,170,680,16320
+3,Interior,Alimentos,98,490,15680
+3,Interior,Bebidas,161,322,5796
+3,Interior,Higiene,141,282,6768
+3,Zona da Mata,Alimentos,163,652,20864
+3,Zona da Mata,Bebidas,173,692,12456
+3,Zona da Mata,Higiene,166,498,11952
+4,Metropolitana,Alimentos,107,214,6848
+4,Metropolitana,Bebidas,183,549,9882
+4,Metropolitana,Higiene,136,272,6528
+4,Interior,Alimentos,128,256,8192
+4,Interior,Bebidas,147,588,10584
+4,Interior,Higiene,157,628,15072
+4,Zona da Mata,Alimentos,119,476,15232
+4,Zona da Mata,Bebidas,144,432,7776
+4,Zona da Mata,Higiene,184,736,17664
+5,Metropolitana,Alimentos,187,374,11968
+5,Metropolitana,Bebidas,182,546,9828
+5,Metropolitana,Higiene,173,519,12456
+5,Interior,Alimentos,125,625,20000
+5,Interior,Bebidas,153,612,11016
+5,Interior,Higiene,186,558,13392
+5,Zona da Mata,Alimentos,146,292,9344
+5,Zona da Mata,Bebidas,134,268,4824
+5,Zona da Mata,Higiene,145,725,17400
+6,Metropolitana,Alimentos,145,290,9280
+6,Metropolitana,Bebidas,138,552,9936
+6,Metropolitana,Higiene,138,690,16560
+6,Interior,Alimentos,161,805,25760
+6,Interior,Bebidas,129,516,9288
+6,Interior,Higiene,128,384,9216
+6,Zona da Mata,Alimentos,182,728,23296
+6,Zona da Mata,Bebidas,185,925,16650
+6,Zona da Mata,Higiene,185,925,22200
+7,Metropolitana,Alimentos,163,489,15648
+7,Metropolitana,Bebidas,134,670,12060
+7,Metropolitana,Higiene,128,256,6144
+7,Interior,Alimentos,131,393,12576
+7,Interior,Bebidas,197,591,10638
+7,Interior,Higiene,171,342,8208
+7,Zona da Mata,Alimentos,166,830,26560
+7,Zona da Mata,Bebidas,193,965,17370
+7,Zona da Mata,Higiene,184,736,17664
+8,Metropolitana,Alimentos,193,386,12352
+8,Metropolitana,Bebidas,137,548,9864
+8,Metropolitana,Higiene,205,820,19680
+8,Interior,Alimentos,137,548,17536
+8,Interior,Bebidas,178,534,9612
+8,Interior,Higiene,181,362,8688
+8,Zona da Mata,Alimentos,156,468,14976
+8,Zona da Mata,Bebidas,187,374,6732
+8,Zona da Mata,Higiene,203,812,19488
+9,Metropolitana,Alimentos,210,630,20160
+9,Metropolitana,Bebidas,148,592,10656
+9,Metropolitana,Higiene,149,298,7152
+9,Interior,Alimentos,205,820,26240
+9,Interior,Bebidas,191,382,6876
+9,Interior,Higiene,143,572,13728
+9,Zona da Mata,Alimentos,168,504,16128
+9,Zona da Mata,Bebidas,136,408,7344
+9,Zona da Mata,Higiene,201,402,9648
+10,Metropolitana,Alimentos,145,725,23200
+10,Metropolitana,Bebidas,143,429,7722
+10,Metropolitana,Higiene,151,755,18120
+10,Interior,Alimentos,205,615,19680
+10,Interior,Bebidas,168,840,15120
+10,Interior,Higiene,162,486,11664
+10,Zona da Mata,Alimentos,174,870,27840
+10,Zona da Mata,Bebidas,220,880,15840
+10,Zona da Mata,Higiene,191,955,22920
+11,Metropolitana,Alimentos,156,468,14976
+11,Metropolitana,Bebidas,169,338,6084
+11,Metropolitana,Higiene,184,368,8832
+11,Interior,Alimentos,216,648,20736
+11,Interior,Bebidas,216,648,11664
+11,Interior,Higiene,141,282,6768
+11,Zona da Mata,Alimentos,221,442,14144
+11,Zona da Mata,Bebidas,170,340,6120
+11,Zona da Mata,Higiene,145,580,13920
+12,Metropolitana,Alimentos,156,468,14976
+12,Metropolitana,Bebidas,182,910,16380
+12,Metropolitana,Higiene,174,522,12528
+12,Interior,Alimentos,220,1100,35200
+12,Interior,Bebidas,178,890,16020
+12,Interior,Higiene,199,597,14328
+12,Zona da Mata,Alimentos,159,318,10176
+12,Zona da Mata,Bebidas,231,1155,20790
+12,Zona da Mata,Higiene,192,960,23040
